@@ -3,6 +3,12 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+data/
+*.pyc
+*.session
+*.session-journal
+
+
 # C extensions
 *.so
 

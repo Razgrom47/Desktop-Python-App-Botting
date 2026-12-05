@@ -1,0 +1,10 @@
+PyQt6>=6.6
+telethon>=1.36
+# Telethon's crypto backends. Without these it falls back to pure-Python AES:
+# the app still works but message encryption is ~10x slower during the build
+# and at runtime. Both have cp315 wheels on Windows.
+cryptg>=0.4
+cryptography>=42
+# Instagram support (unofficial client). The app runs fine without it; the
+# Instagram provider will just tell you to install this when you connect.
+instagrapi>=2.0
